@@ -14,6 +14,7 @@ export const profile = {
   email: "adityasiagian07@gmail.com",
   github: "https://github.com/padme-sudo",
   linkedin: "https://www.linkedin.com/in/adityasiagian/",
+  instagram: "https://www.instagram.com/_adityasiagian/",
 };
 
 export const techStack = [
